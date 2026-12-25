@@ -3,7 +3,7 @@ name: Schedule Diagnostic
 on:
   workflow_dispatch:
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '37 * * * *'
 
 jobs:
   test:
